@@ -15,8 +15,8 @@ count = len(array)
 
 for i in range(count - 1):
     minn = i
-    for j in range(count):
-        if j > i and array[j] < array[minn]:
+    for j in range(i + 1, count):
+        if array[j] < array[minn]:
             minn = j
     if minn != i:
         temp = array[i]

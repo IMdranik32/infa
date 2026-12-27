@@ -1,0 +1,21 @@
+import random
+
+array = []
+for i in range(5):
+    array.append(random.randint(0, 100))
+
+print(f"Исходный список: {array}")
+
+count = len(array)
+
+for i in range(count - 1):
+    min_i = i
+    for j in range(i + 1, count):
+        if array[j] < array[min_i]:
+            min_i = j
+    if min_i != i:
+        temp = array[i]
+        array[i] = array[min_i]
+        array[min_i] = temp
+
+print("Отсортированный список по возрастанию:", array)

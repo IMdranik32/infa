@@ -1,6 +1,7 @@
 import random
 
 array = []
+temp = 0
 for i in range(5):
     array.append(random.randint(0, 100))
 

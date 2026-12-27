@@ -10,12 +10,12 @@ count = len(array)
 
 for i in range(count - 1):
     min_i = i
-    for j in range(i + 1, count):
-        if array[j] < array[min_i]:
+    for j in range(count):
+        if j > i and array[j] < array[min_i]:
             min_i = j
     if min_i != i:
         temp = array[i]
         array[i] = array[min_i]
         array[min_i] = temp
 
-print("Отсортированный список по возрастанию:", array)
+print(f"Отсортированный список по возрастанию: {array}")
